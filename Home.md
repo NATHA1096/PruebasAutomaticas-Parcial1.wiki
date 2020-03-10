@@ -12,4 +12,4 @@
 
 ## RedReader
 
-* <a href="">Estrategia de pruebas</a>
+* <a href="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/wiki/RedReader-Estrategia-de-pruebas">Estrategia de pruebas</a>
