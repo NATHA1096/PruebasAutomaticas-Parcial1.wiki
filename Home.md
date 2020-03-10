@@ -8,9 +8,8 @@
 # Aplicaciones
 ## Todoist
   
-* <li><a href="">Estrategia de pruebas</a></li></li>
-
+* <a href="">Estrategia de pruebas</a>
 
 ## RedReader
 
-* <li><a href="">Estrategia de pruebas</a></li></li>
+* <a href="">Estrategia de pruebas</a>
