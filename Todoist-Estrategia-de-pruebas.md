@@ -29,3 +29,5 @@
 
 ## Tipos y niveles de pruebas
 Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin, utilizando las pruebas exploratorias. Además se van a realizar pruebas E2E utilizando Cypress y Puppeteer + Jest.
+
+* <a href="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/wiki/Todoist---Pruebas-exploratorias">Pruebas exploratorias</a>
