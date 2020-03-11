@@ -1,6 +1,6 @@
 Las pruebas en esta primera etapa son exploratorias con el fin de conocer lo que ofrecen la aplicación(Todoist). Es por esto que no se hace uso de herramientas automatizadas sino que se realiza un proceso manual de instalación y exploración.
 
-A continuación se listan las funcionalidades core encontradas en la aplicación sobre las que se realizaron las pruebas exploratorias:
+A continuación se listan las funcionalidades core encontradas en la aplicación sobre las que se realizaron las pruebas exploratorias, al final de esta página se listan los defectos encontrados:
 
 * registro
 * agregar tarea(con fecha repetitiva, fecha de comienzo, prioridad)
