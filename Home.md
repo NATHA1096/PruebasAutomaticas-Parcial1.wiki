@@ -3,7 +3,6 @@
 **Integrantes:**
 
 * Nathalia Álvarez - na.alvarezc@uniandes.edu.co
-* Sergio
 
 # Aplicaciones
 ## Todoist
