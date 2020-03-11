@@ -142,7 +142,7 @@ A continuación se listan las funcionalidades core encontradas en la aplicación
 <br>
 
 * Buscar tarea
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/buscar.JPG" width="90%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/buscar.jpg" width="90%" />
 <br>
 <br>
 <br>
