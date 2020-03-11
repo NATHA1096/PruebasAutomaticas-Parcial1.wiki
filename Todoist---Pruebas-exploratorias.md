@@ -44,7 +44,7 @@ A continuación se listan las funcionalidades core encontradas en la aplicación
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea2.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea3.JPG" width="7090" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea3.JPG" width="90%" />
 <br>
 <br>
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea4.JPG" width="90%" />
