@@ -18,7 +18,7 @@ A continuación se listan las funcionalidades core encontradas en la aplicación
 ## Screenshots de las pruebas sobre las funcionalidades anteriores
 
 * Registro
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro.JPG" width="80%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro.JPG" width="90%" />
 <br>
 <br>
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro1.JPG" width="70%" />
