@@ -15,30 +15,29 @@ Funciona en múltiples plataformas y dispositivos, incluidos Windows, Android, A
 ## Contexto de ejecución
 
   * ### Recursos Disponibles
-  Se cuenta con dos integrantes en el equipo, en donde 
-  cada integrante tiene 4 horas disponibles para las 
+  Se cuenta solo con un integrante en el equipo, en donde 
+  este integrante tiene 4 horas disponibles para las 
   pruebas de esta aplicación. Esto se toma teniendo en 
-  cuenta que cada integrante tiene disponibles 8 horas para realizar las pruebas sobre las dos aplicaciones del parcial.
+  cuenta que un integrante tiene disponibles 8 horas para realizar las pruebas sobre las dos aplicaciones del parcial.
 
   Dentro de las 4 horas establecidas se incluye el tiempo 
   de documentación del proceso y resultado de las 
   pruebas.
   
-  Además se cuenta con las siguientes maquinas para realizar las pruebas.
+  Además se cuenta con la siguientes maquina para realizar las pruebas.
   | Especificaciones |
   |----|
   | Dell Intel Core i7, RAM 16GB, 64 bit, Windows |
-  |  |
-
+  
   Las pruebas se van a realizar sobre el navegador Chrome en su última version. 
 
 ## Objetivos del proceso de pruebas
 
   * Comprender el funcionamiento de la aplicación a través de pruebas exploratorias sobre sus principales funcionalidades.
-  *
-  *
+  * Ejecutar pruebas E2E con el framewrok de Cypress
 
 ## Tipos y niveles de pruebas
-Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin, utilizando las pruebas exploratorias. Además se van a realizar pruebas E2E utilizando Cypress y Puppeteer + Jest.
+Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin, utilizando las pruebas exploratorias. Además se van a realizar pruebas E2E utilizando Cypress.
 
 * <a href="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/wiki/Todoist---Pruebas-exploratorias">Pruebas exploratorias</a>
+* <a href="">Pruebas E2E</a>
