@@ -21,119 +21,119 @@ A continuación se listan las funcionalidades core encontradas en la aplicación
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro1.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro1.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro2.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro2.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro3.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro3.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro4.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/registro4.JPG" width="90%" />
 <br>
 <br>
 
 * agregar tarea(con fecha repetitiva, fecha de comienzo, prioridad)
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea1.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea1.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea2.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea2.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea3.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea3.JPG" width="7090" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea4.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea4.JPG" width="90%" />
 <br>
 <br>
 
 * editar tarea
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea5.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea5.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea6.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea6.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea7.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/tarea7.JPG" width="90%" />
 <br>
 <br>
 
 * agregar subtarea
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/subtarea.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/subtarea.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/subtarea1.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/subtarea1.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/subtarea2.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/subtarea2.JPG" width="90%" />
 <br>
 <br>
 
 * agregar proyecto
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/proyecto.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/proyecto.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/proyecto1.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/proyecto1.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/proyecto2.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/proyecto2.JPG" width="90%" />
 <br>
 <br>
 
 * mover una tarea a otro proyecto
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/mover.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/mover.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/mover1.jpg" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/mover1.jpg" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/mover2.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/mover2.JPG" width="90%" />
 <br>
 <br>
 
 * marcar una tarea como realizada
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/check.jpg" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/check.jpg" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/check1.jpg" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/check1.jpg" width="90%" />
 <br>
 <br>
 
 * mirar Today(las tareas programadas para hoy)
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/today.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/today.JPG" width="90%" />
 <br>
 <br>
 
 * mirar Next 7 days(las tareas programadas para los siguientes 7 dias)
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/next7days.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/next7days.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/next7days1.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/next7days1.JPG" width="90%" />
 <br>
 <br>
 
 * eliminar tarea
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/eliminar.jpg" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/eliminar.jpg" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/eliminar1.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/eliminar1.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/eliminar2.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/eliminar2.JPG" width="90%" />
 <br>
 <br>
 
 * mirar progreso de tareas
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/progreso.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/progreso.JPG" width="90%" />
 <br>
 <br>
 
 * inicio de sesion
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/login.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/login.JPG" width="90%" />
 <br>
 <br>
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/login1.JPG" width="70%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/login1.JPG" width="90%" />
