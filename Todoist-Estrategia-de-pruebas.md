@@ -1,7 +1,7 @@
 ## Descripción
 Todoist es una de las aplicaciones de gestión de tareas más populares del mundo. Es un software de administración de tareas fuerte y poderoso que se puede usar para equipos pequeños, personas del común y profesionales para administrar cualquier cosa, desde una lista de compras hasta proyectos importantes en el trabajo. Todoist puede ser un administrador de tareas simple o una herramienta de colaboración sólida para equipos por igual.
 
-Funciona en múltiples plataformas y dispositivos, incluidos Windows, Android, Apple iOS, Mac y todos los principales navegadores web.
+Funciona en múltiples plataformas y dispositivos, incluidos Windows, Android, Apple iOS, Mac y todos los principales navegadores web. Cuentan con un API desarrollada con la libreria oficial de Python compatible con Doist y también permite la inteegración con aplicaciones diarias como Calendario de Google, Slack, entre otras.
 
 ### Funcionalidades:
 * Agregue y complete tareas en el momento en que aparecen en su cabeza.
