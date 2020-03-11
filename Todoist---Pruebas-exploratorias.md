@@ -14,6 +14,7 @@ A continuación se listan las funcionalidades core encontradas en la aplicación
 * mirar Next 7 days
 * mirar progreso de tareas
 * inicio de sesion
+* buscar tarea
 
 ## Screenshots de las pruebas sobre las funcionalidades anteriores
 
@@ -137,3 +138,15 @@ A continuación se listan las funcionalidades core encontradas en la aplicación
 <br>
 <br>
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/login1.JPG" width="90%" />
+<br>
+<br>
+
+* Buscar tarea
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Pruebas-exploratorias/buscar.JPG" width="90%" />
+<br>
+<br>
+<br>
+
+## Defectos encontrados:
+* Las subtareas muchas veces se toman como tareas, es decir si doy check para completar alguna Subtarea, sale un mensaje 1 **Task completed** en vez de decir que es una Subtarea, lo mismo si voy a mirar el progeso de lo que he completado, tanto las tareas como las subtareas se cuentan en el progreso como **Completed tasks**.
+* Al crear una cuenta por defecto esta se crea con el idioma en Inglés y crea un proyecto por defecto llamado **Welcome**, si vamos a Settings a cambiar la configuración del idioma a Español, Todas las etiquetas que estaban por defecto cambian a español excepto el nombre de este proyecto **Welcome**.
