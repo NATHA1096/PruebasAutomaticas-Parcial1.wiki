@@ -4,10 +4,10 @@
 ## Contexto de ejecución
 
   * ### Recursos Disponibles
-  Se cuenta con dos integrantes en el equipo, en donde 
-  cada integrante tiene 4 horas disponibles para las 
+  Se cuenta solo con un integrante en el equipo, en donde 
+  este integrante tiene 4 horas disponibles para las 
   pruebas de esta aplicación. Esto se toma teniendo en 
-  cuenta que cada integrante tiene disponibles 8 horas para realizar las pruebas sobre las dos aplicaciones del parcial.
+  cuenta que un integrante tiene disponibles 8 horas para realizar las pruebas sobre las dos aplicaciones del parcial.
 
   Dentro de las 4 horas establecidas se incluye el tiempo 
   de documentación del proceso y resultado de las 
@@ -15,19 +15,17 @@
   
   Además se cuenta con las siguientes máquinas para realizar las pruebas.
 
-  * Dispositivos móviles:
+  * Dispositivo móvil:
 
 | Especificaciones |
 |----|
 | Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB |
-|  |
 
   * Hardware:
 
 | Especificaciones |
 |----|
 | Dell Intel Core i7, RAM 16GB, 64 bit, Windows |
-|  |
 
 ## Objetivos del proceso de pruebas
 
