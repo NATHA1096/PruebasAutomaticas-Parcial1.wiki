@@ -40,4 +40,4 @@ Funciona en múltiples plataformas y dispositivos, incluidos Windows, Android, A
 Las pruebas que serán ejecutadas son a nivel de sistema, nuestra idea es probar funcionalidades individuales, o combinadas con flujos completos de inicio a fin, utilizando las pruebas exploratorias. Además se van a realizar pruebas E2E utilizando Cypress.
 
 * <a href="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/wiki/Todoist---Pruebas-exploratorias">Pruebas exploratorias</a>
-* <a href="">Pruebas E2E</a>
+* <a href="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/wiki/Todoist-Pruebas-E2E">Pruebas E2E</a>
