@@ -2,10 +2,11 @@ Se definio realizar pruebas E2E sobre las siguientes funcionalidades mencionadas
 
 * Registro
 * Iniciar sesión
-* Crear proyecto
-* agregar tarea(con fecha repetitiva, fecha de comienzo, prioridad) - buscar tarea
-* editar tarea
-* agregar subtarea
-* mover una tarea a otro proyecto
-* marcar una tarea como realizada
-* mirar progreso de tareas 
+* Proyectos
+* Tareas
+* Subtareas
+* Otras acciones
+
+A continuación se muestra el detalle de los escenarios que se ejecutaron para cada una de las funcionalidades mencionadas anteriormente:
+
+## Registro
