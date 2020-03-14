@@ -72,7 +72,7 @@ A continuación se muestra el detalle de los escenarios exitosos y fallidos que 
 5. Buscar una sutarea no existente.
 6. Agregar una subtarea sin nombre.
 
-![](https://j.gifs.com/nxoBMD.gif)
+![](https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/Todoist/Gif/subtasks.gif)
 
 [Click aqui para ver directamente el video](https://j.gifs.com/nxoBMD.gif)
 
