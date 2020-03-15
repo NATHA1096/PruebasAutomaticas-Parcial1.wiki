@@ -2,7 +2,7 @@ Las pruebas en esta primera etapa son exploratorias con el fin de encontrar defe
 
 A continuación se listan las funcionalidades sobre las que se encontraron defectos de la aplicación comparando ambos apk con base en las pruebas exploratorias:
 
-**1.** Recién se abre la aplicación, el pop up de Log in muestra un mensaje diferente:
+**1. Recién se abre la aplicación, el pop up de Log in muestra un mensaje diferente:**
 
 **Apk Limpia:** Accounts
 <br>
@@ -11,7 +11,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/login.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/login.png" width="30%" />
 
-**2.** En la pantalla principal (y en todas las pantallas) de la aplicación se ve un color diferente en el encabezado, y un titulo que solo tiene el apk limpio:
+<br>
+<br>
+
+**2. En la pantalla principal (y en todas las pantallas) de la aplicación se ve un color diferente en el encabezado, y un titulo que solo tiene el apk limpio:**
 
 **Apk Limpia:** Color Rojo, tiene el titulo "Subscribed Subreddits"
 <br>
@@ -20,7 +23,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/principal.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/principal.png" width="30%" />
 
-**3.** En la pantalla principal, al dar click a "Front Page" redirige a otra página diferente:
+<br>
+<br>
+
+**3. En la pantalla principal, al dar click a "Front Page" redirige a otra página diferente:**
 
 **Apk Limpia:** Redirige a la página de Front Page
 <br>
@@ -29,7 +35,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/frontpage.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/frontpage.png" width="30%" />
 
-**4.** En la pantalla principal, al dar click a "All Subreddits" redirige a otra página diferente:
+<br>
+<br>
+
+**4. En la pantalla principal, al dar click a "All Subreddits" redirige a otra página diferente:**
 
 **Apk Limpia:** Redirige a la página de All Subreddits
 <br>
@@ -38,7 +47,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/allsubreddits.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/allsubreddits.png" width="30%" />
 
-**5.** En la pantalla principal, al dar click a "Announcements" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**5. En la pantalla principal, al dar click a "Announcements" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 53,508,086 suscribers
 <br>
@@ -47,7 +59,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/announcements.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/announcements.png" width="30%" />
 
-**6.** En la pantalla principal, al dar click a "askreddit" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:
+<br>
+<br>
+
+**6. En la pantalla principal, al dar click a "askreddit" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:**
 
 **Apk Limpia:** 26,848,586 suscribers
 <br>
@@ -56,7 +71,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/askreddit.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/askreddit.png" width="30%" />
 
-**7.** En la pantalla principal, al dar click a "diy" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**7. En la pantalla principal, al dar click a "diy" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 17,119,809 suscribers
 <br>
@@ -65,7 +83,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/diy.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/diy.png" width="30%" />
 
-**8.** En la pantalla principal, al dar click a "earthporn" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**8. En la pantalla principal, al dar click a "earthporn" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 19,445,354 suscribers
 <br>
@@ -74,7 +95,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/earthporn.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/earthporn.png" width="30%" />
 
-**9.** En la pantalla principal, al dar click a "food" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**9. En la pantalla principal, al dar click a "food" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 17,945,544 suscribers
 <br>
@@ -83,7 +107,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/food.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/food.png" width="30%" />
 
-**10.** En la pantalla principal, al dar click a "funny" se ven algunos numeros de comentarios diferentes:
+<br>
+<br>
+
+**10. En la pantalla principal, al dar click a "funny" se ven algunos numeros de comentarios diferentes:**
 
 **Apk Limpia:** 141 y 532 comentarios
 <br>
@@ -92,7 +119,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/funny.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/funny.png" width="30%" />
 
-**11.** En la pantalla principal, al dar click a "getmotivated" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**11. En la pantalla principal, al dar click a "getmotivated" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 15,750,899 suscribers
 <br>
@@ -101,7 +131,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/getmotivated.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/getmotivated.png" width="30%" />
 
-12. En la pantalla principal, al dar click a "gifs" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**12. En la pantalla principal, al dar click a "gifs" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 19,657,213 suscribers
 <br>
@@ -110,7 +143,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/gifs.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/gifs.png" width="30%" />
 
-13. En la pantalla principal, al dar click a "jokes" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**13. En la pantalla principal, al dar click a "jokes" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 18,000,115 suscribers
 <br>
@@ -119,7 +155,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/jokes.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/jokes.png" width="30%" />
 
-**14.** En la pantalla principal, al dar click a "lifeprotips" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**14. En la pantalla principal, al dar click a "lifeprotips" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 14,420,031 suscribers
 <br>
@@ -128,7 +167,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/lifeprotips.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/lifeprotips.png" width="30%" />
 
-**15.** En la pantalla principal, al dar click a "mildlyinteresting" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**15. En la pantalla principal, al dar click a "mildlyinteresting" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 17,187,403 suscribers
 <br>
@@ -137,7 +179,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/mildlyinteresting.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/mildlyinteresting.png" width="30%" />
 
-**16.** En la pantalla principal, al dar click a "music" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:
+<br>
+<br>
+
+**16. En la pantalla principal, al dar click a "music" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:**
 
 **Apk Limpia:** 22,785,470 suscribers
 <br>
@@ -146,7 +191,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/music.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/music.png" width="30%" />
 
-**17.** En la pantalla principal, al dar click a "news" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:
+<br>
+<br>
+
+**17. En la pantalla principal, al dar click a "news" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:**
 
 **Apk Limpia:** 20,076,347 suscribers
 <br>
@@ -155,7 +203,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/news.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/news.png" width="30%" />
 
-**18.** En la pantalla principal, al dar click a "personalfinance" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**18. En la pantalla principal, al dar click a "personalfinance" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 14,139,690 suscribers
 <br>
@@ -164,7 +215,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/personalfinance.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/personalfinance.png" width="30%" />
 
-**19.** En la pantalla principal, al dar click a "pics" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**19. En la pantalla principal, al dar click a "pics" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 24,054,160 suscribers
 <br>
@@ -173,7 +227,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/pics.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/pics.png" width="30%" />
 
-**20.** En la pantalla principal, al dar click a "space" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**20. En la pantalla principal, al dar click a "space" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 16,520,459 suscribers
 <br>
@@ -182,7 +239,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/space.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/space.png" width="30%" />
 
-**21.** En la pantalla principal, al dar click a "television" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:
+<br>
+<br>
+
+**21. En la pantalla principal, al dar click a "television" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:**
 
 **Apk Limpia:** 16,230,455 suscribers
 <br>
@@ -191,7 +251,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/television.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/television.png" width="30%" />
 
-**22.** En la pantalla principal, al dar click a "upliftingnews" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**22. En la pantalla principal, al dar click a "upliftingnews" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 16,538,626 suscribers
 <br>
@@ -200,7 +263,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/upliftingnews.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/upliftingnews.png" width="30%" />
 
-**23.** En la pantalla principal, al dar click a "videos" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**23. En la pantalla principal, al dar click a "videos" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 22,348,229 suscribers
 <br>
@@ -209,7 +275,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/videos.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/videos.png" width="30%" />
 
-**24.** En la pantalla principal, al dar click a "worldnews" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:
+<br>
+<br>
+
+**24. En la pantalla principal, al dar click a "worldnews" se ve un número diferente de suscriptores y los números de comentarios tambien cambian:**
 
 **Apk Limpia:** 23,377,145 suscribers
 <br>
@@ -218,7 +287,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/worldnews.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/worldnews.png" width="30%" />
 
-**25.** En la pantalla principal, al dar click a "writingprompts" se ve un número diferente de suscriptores:
+<br>
+<br>
+
+**25. En la pantalla principal, al dar click a "writingprompts" se ve un número diferente de suscriptores:**
 
 **Apk Limpia:** 14,286,588 suscribers
 <br>
@@ -227,7 +299,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/writingprompts.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/writingprompts.png" width="30%" />
 
-26. En la pantalla principal, en las punticos de arriba a la derecha, al dar click en "Accounts" no aparece el pop up:
+<br>
+<br>
+
+**26. En la pantalla principal, en las punticos de arriba a la derecha, al dar click en "Accounts" no aparece el pop up:**
 
 **Apk Limpia:** Aparece el pop up de "Reddits Accounts"
 <br>
@@ -236,7 +311,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/accounts.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/accounts.png" width="30%" />
 
-**27.** En la pantalla principal, en las punticos de arriba a la derecha, al dar click en "Themes" aparece el pop up de "Reddits Accounts":
+<br>
+<br>
+
+**27. En la pantalla principal, en las punticos de arriba a la derecha, al dar click en "Themes" aparece el pop up de "Reddits Accounts":**
 
 **Apk Limpia:** Aparece el pop up "Theme"
 <br>
@@ -245,7 +323,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/theme.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/theme.png" width="30%" />
 
-**28.** En Settings - Appearance, no aparece el valor en varias propiedades:
+<br>
+<br>
+
+**28. En Settings - Appearance, no aparece el valor en varias propiedades:**
 
 **Apk Limpia:** Black, Normal
 <br>
@@ -254,7 +335,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/appearance.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/appearance.png" width="30%" />
 
-**29.** En Settings - Behaviour, no aparece el valor en varias propiedades:
+<br>
+<br>
+
+**29. En Settings - Behaviour, no aparece el valor en varias propiedades:**
 
 **Apk Limpia:** Hot, Best, Toggle Collapse, Action Menu
 <br>
@@ -263,7 +347,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/bahaviour.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/bahaviour.png" width="30%" />
 
-**30.** En Settings - Behaviour, cuando se intenta volver atrás se detiene la aplicación y se sale:
+<br>
+<br>
+
+**30. En Settings - Behaviour, cuando se intenta volver atrás se detiene la aplicación y se sale:**
 
 **Apk Limpia:** Vuelve a la pantalla principal
 <br>
@@ -272,7 +359,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/bahaviour2.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/bahaviour2.png" width="30%" />
 
-**31.** En Settings - Cache, no aparece el valor en varias propiedades:
+<br>
+<br>
+
+**31. En Settings - Cache, no aparece el valor en varias propiedades:**
 
 **Apk Limpia:** 1 week, 1 day
 <br>
@@ -281,7 +371,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/cache.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/cache.png" width="30%" />
 
-**32.** En Settings - Menus, en "Post Context Menu Items" hay un check diferente:
+<br>
+<br>
+
+**32. En Settings - Menus, en "Post Context Menu Items" hay un check diferente:**
 
 **Apk Limpia:** View in External Browser
 <br>
@@ -290,7 +383,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/postcontextmenu.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/postcontextmenu.png" width="30%" />
 
-**33.** En Settings - Menus, en "Post Toolbar Items" hay un check diferente:
+<br>
+<br>
+
+**33. En Settings - Menus, en "Post Toolbar Items" hay un check diferente:**
 
 **Apk Limpia:** View in External Browser
 <br>
@@ -299,7 +395,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/posttoolbarmenu.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/posttoolbarmenu.png" width="30%" />
 
-**34.** En Settings - Menus, en "Link Context Menu Items" hay un check diferente:
+<br>
+<br>
+
+**34. En Settings - Menus, en "Link Context Menu Items" hay un check diferente:**
 
 **Apk Limpia:** View in External Browser
 <br>
@@ -308,7 +407,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/linkcontextmenu.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/linkcontextmenu.png" width="30%" />
 
-**35.** En Settings - Menus, en "Subreddit Context Menu Items" hay un check diferente:
+<br>
+<br>
+
+**35. En Settings - Menus, en "Subreddit Context Menu Items" hay un check diferente:**
 
 **Apk Limpia:** View in External Browser
 <br>
@@ -317,7 +419,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/subredditcontextmenu.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/subredditcontextmenu.png" width="30%" />
 
-**36.** En Settings - Menus, cuando se intenta volver atrás se detiene la aplicación y se sale:
+<br>
+<br>
+
+**36. En Settings - Menus, cuando se intenta volver atrás se detiene la aplicación y se sale:**
 
 **Apk Limpia:** Vuelve a la pantalla principal
 <br>
@@ -326,7 +431,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/aftermenus.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/aftermenus.png" width="30%" />
 
-**37.** En Settings - About, están invertidas dos opciones:
+<br>
+<br>
+
+**37. En Settings - About, están invertidas dos opciones:**
 
 **Apk Limpia:** aparece primero What's New, luego License
 <br>
@@ -335,7 +443,10 @@ A continuación se listan las funcionalidades sobre las que se encontraron defec
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/about.png" width="30%" />
 <img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/about.png" width="30%" />
 
-**38.** En Settings - About, al dar click en "What's New" se detiene la aplicación y se sale:
+<br>
+<br>
+
+**38. En Settings - About, al dar click en "What's New" se detiene la aplicación y se sale:**
 
 **Apk Limpia:** Sale la pantalla de "What's New"
 <br>
