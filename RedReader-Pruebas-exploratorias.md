@@ -2,14 +2,14 @@ Las pruebas en esta primera etapa son exploratorias con el fin de encontrar defe
 
 A continuación se listan las funcionalidades sobre las que se encontraron defectos de la aplicación comparando ambos apk con base en las pruebas exploratorias:
 
-1. Recién se abre la aplicación, el pop up de Log in muestra un mensaje diferente:
+**1.** Recién se abre la aplicación, el pop up de Log in muestra un mensaje diferente:
 
 **Apk Limpia:** Accounts
 <br>
 **Apk modificada:** MISO4208
 
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/login.png" width="20%" />
-<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/login.png" width="20%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-limpia/login.png" width="30%" />
+<img src="https://github.com/NATHA1096/PruebasAutomaticas-Parcial1/blob/master/RedReader/Pruebas-exploratorias/apk-modificada/login.png" width="30%" />
 
 2. En la pantalla principal (y en todas las pantallas) de la aplicación se ve un color diferente en el encabezado, y un titulo que solo tiene el apk limpio:
 **Apk Limpia:** Color Rojo, tiene el titulo "Subscribed Subreddits"
