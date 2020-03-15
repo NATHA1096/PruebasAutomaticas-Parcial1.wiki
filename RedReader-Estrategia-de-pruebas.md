@@ -39,15 +39,7 @@ RedReader está construido con Gradle. Se requieren varias dependencias (y se en
   de documentación del proceso y resultado de las 
   pruebas.
   
-  Además se cuenta con las siguientes máquinas para realizar las pruebas.
-
-  * Dispositivo móvil:
-
-| Especificaciones |
-|----|
-| Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB |
-
-  * Hardware:
+  Además se cuenta con las siguiente máquinas para realizar las pruebas.
 
 | Especificaciones |
 |----|
