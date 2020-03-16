@@ -1,1 +1,3 @@
 Se definio realizar pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar los screenshots tomados en las pruebas exploratorias para ambos apk de esta aplicación y ver visualmente las comparaciones entre ambos apks.
+
+Se analizaron y compararon los screenshots de las pruebas exploratorias, con ayuda de la herramienta ResembleJS se pudo ver las detecciones visuales de los defectos reportados en las pruebas exploratorias e incluso se ven más defectos que no fueron vistos en las pruebas exploratorias.
